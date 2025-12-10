@@ -1,0 +1,73 @@
+
+body { width: 1200px; 
+    margin: auto; 
+    font-family:Arial; 
+    background:#d1d1d1; 
+}
+
+header {
+    background:#fff; 
+    padding:15px 20px; 
+    display:flex;
+    justify-content:space-between; 
+    align-items:center;
+    border-bottom:1px solid #bcbcbc;
+}
+
+.logo {
+    color: #0038AF;
+    font-weight: bold;
+}
+
+nav a { margin-left:20px; 
+    text-decoration:none; 
+    color:#000; 
+}
+
+nav { 
+    display:flex; 
+}
+
+.burger {
+    display:none; 
+    cursor:pointer; 
+    font-size:28px; 
+    padding:5px 10px;
+}
+
+@media (max-width:768px) {
+    nav {
+        display:none;
+        position:absolute;
+        top:70px; left:0; width:100%;
+        background:#fff; flex-direction:column;
+        padding:20px;
+        border-bottom:1px solid #ccc;
+    }
+    nav a { margin:10px 0; }
+    .burger { display:block; }
+    .search-bar { display:none; }
+}
+
+.section { padding:60px 20px; }
+
+.hero { 
+    display:flex; 
+    justify-content:space-between; 
+}
+
+@media(max-width:768px){
+    .hero { flex-direction:column; text-align:center; }
+}
+
+.format-block, .blue-card, .course-card {
+    background:#eaeaea; 
+    margin-bottom:20px; 
+    padding:20px; 
+    border-radius:8px;
+}
+
+.courses-flex { display:flex; gap:20px; }
+@media(max-width:768px){
+    .courses-flex { flex-direction:column; }
+}
